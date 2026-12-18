@@ -82,22 +82,29 @@
                 <h1 class="text-6xl font-bold text-center py-20 text-white">About Me</h1>
                 <div class="card bg-base-100/80 shadow max-w-3xl mx-auto">
                     <div class="card-body text-lg gap-4">
-                        <p>I'm a Computer Science Technology student at John Abbott College, graduating in May 2027, and I'm looking for a <strong>software development internship from January to May 2027</strong>.</p>
-                        <p>I love building full-stack apps from end to end: the database, the API and the part people actually click on. Lately, most of my projects involve AI, like a coding agent that fixes bugs on its own and a pipeline that turns market news into a daily email digest.</p>
-                        <p>I work in both English and French.</p>
+                        <p>Software developer and CS student at John Abbott College. I enjoy working across the whole stack, from databases and APIs to the interface, and lately I've been building with AI and LLMs.</p>
                     </div>
                 </div>
-                <div class="grid gap-5 md:grid-cols-2 max-w-5xl mx-auto mt-10">
+                {% assign devicon = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/" %}
+                <div class="grid gap-6 md:grid-cols-2 max-w-6xl mx-auto mt-10">
                     {% for group in site.data.skills %}
-                    <div class="card bg-base-100/80 shadow">
+                    <div class="card bg-base-100/80 shadow-lg border border-white/10">
                         <div class="card-body">
-                            <h2 class="card-title">{{ group.group }}</h2>
-                            <div class="flex flex-wrap gap-2">
-                                {% for item in group.items %}<span class="badge badge-soft">{{ item }}</span>{% endfor %}
+                            <h2 class="card-title text-white mb-2">{{ group.group }}</h2>
+                            <div class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-3">
+                                {% for item in group.items %}
+                                <div class="skill-tile">
+                                    <img src="{{ devicon }}{{ item.icon }}.svg" alt="{{ item.name }} logo" class="w-10 h-10{% if item.invert %} invert{% endif %}" loading="lazy">
+                                    <span>{{ item.name }}</span>
+                                </div>
+                                {% endfor %}
                             </div>
                         </div>
                     </div>
                     {% endfor %}
+                </div>
+                <div class="flex flex-wrap gap-3 justify-center max-w-4xl mx-auto mt-8">
+                    {% for practice in site.data.practices %}<span class="badge badge-lg badge-outline badge-primary">{{ practice }}</span>{% endfor %}
                 </div>
             </div>
 
@@ -111,21 +118,39 @@
 
             <div id="involvement" class="mx-10">
                 <h1 class="text-6xl font-bold text-center py-20 text-white">Involvement</h1>
-                <div class="flex flex-col gap-5 max-w-3xl mx-auto">
+                <ul class="timeline timeline-vertical timeline-snap-icon max-md:timeline-compact max-w-5xl mx-auto">
                     {% for item in site.data.involvement %}
-                    <div class="card bg-base-100/80 shadow">
-                        <div class="card-body">
-                            <p class="text-sm opacity-70">{{ item.date }}</p>
-                            <h2 class="card-title">{{ item.title }}</h2>
-                            <p class="opacity-80">{{ item.org }}</p>
-                            <p>{{ item.text }}</p>
+                    {% assign odd = forloop.index | modulo: 2 %}
+                    <li>
+                        {% unless forloop.first %}<hr class="bg-primary/40">{% endunless %}
+                        <div class="timeline-middle">
+                            <div class="w-12 h-12 rounded-full bg-base-100 border-2 border-primary flex items-center justify-center text-2xl shadow-lg">{{ item.icon }}</div>
                         </div>
-                    </div>
+                        <div class="{% if odd == 1 %}timeline-start md:text-end{% else %}timeline-end{% endif %} mb-10">
+                            <div class="card bg-base-100/80 shadow-lg border border-white/10 hover:-translate-y-1 transition-transform duration-200">
+                                <div class="card-body">
+                                    <div class="flex flex-wrap gap-2 items-center {% if odd == 1 %}md:justify-end{% endif %}">
+                                        <span class="badge badge-primary">{{ item.tag }}</span>
+                                        <time class="font-mono text-sm opacity-70">{{ item.date }}</time>
+                                    </div>
+                                    <h2 class="text-xl font-bold text-white">{{ item.title }}</h2>
+                                    <p class="text-primary font-medium">{{ item.org }}</p>
+                                    <p class="opacity-90">{{ item.text }}</p>
+                                    {% if item.highlights %}
+                                    <div class="flex flex-wrap gap-2 mt-1 {% if odd == 1 %}md:justify-end{% endif %}">
+                                        {% for h in item.highlights %}<span class="badge badge-soft">{{ h }}</span>{% endfor %}
+                                    </div>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        {% unless forloop.last %}<hr class="bg-primary/40">{% endunless %}
+                    </li>
                     {% endfor %}
-                </div>
+                </ul>
 
                 <h2 class="text-4xl font-bold text-center pt-20 pb-10 text-white">Outside of Code</h2>
-                <div class="flex flex-wrap gap-5 justify-center max-w-3xl mx-auto">
+                <div class="flex flex-wrap gap-5 justify-center max-w-5xl mx-auto">
                     {% for hobby in site.data.hobbies %}
                     <div class="card bg-base-100/80 shadow w-40">
                         <div class="card-body items-center text-center">
@@ -137,7 +162,7 @@
                 </div>
             </div>
 
-            <div class="flex justify-center mt-100 pb-5">
+            <div class="flex justify-center mt-20 pb-10">
                 <button onclick="window.scrollTo({top: 0})" class="btn btn-outline btn-wide">Back to Top</button>
             </div>
         </div>

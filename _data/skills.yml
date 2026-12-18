@@ -1,8 +1,41 @@
+# icon: Devicon file name (https://devicon.dev). invert: true for black logos on the dark background.
 - group: Languages
-  items: [Python, TypeScript, JavaScript, C#, Java, C++, Kotlin, SQL, HTML, CSS]
+  items:
+    - { name: Python, icon: python/python-original }
+    - { name: TypeScript, icon: typescript/typescript-original }
+    - { name: JavaScript, icon: javascript/javascript-original }
+    - { name: C#, icon: csharp/csharp-original }
+    - { name: Java, icon: java/java-original }
+    - { name: C++, icon: cplusplus/cplusplus-original }
+    - { name: Kotlin, icon: kotlin/kotlin-original }
+    - { name: SQL, icon: azuresqldatabase/azuresqldatabase-original }
+    - { name: HTML, icon: html5/html5-original }
+    - { name: CSS, icon: css3/css3-original }
 - group: Frameworks & Libraries
-  items: [React, Next.js, Node.js, ASP.NET, Jetpack Compose, Compose Multiplatform, WPF, Tailwind CSS]
+  items:
+    - { name: React, icon: react/react-original }
+    - { name: Next.js, icon: nextjs/nextjs-original, invert: true }
+    - { name: Node.js, icon: nodejs/nodejs-original }
+    - { name: ASP.NET, icon: dotnetcore/dotnetcore-original }
+    - { name: Jetpack Compose, icon: jetpackcompose/jetpackcompose-original }
+    - { name: Compose Multiplatform, icon: kotlin/kotlin-original }
+    - { name: WPF, icon: windows11/windows11-original }
+    - { name: Tailwind CSS, icon: tailwindcss/tailwindcss-original }
 - group: Data & Cloud
-  items: [PostgreSQL, MySQL, SQL Server, MongoDB, Supabase, Firebase, Azure, AWS, Vercel]
-- group: Tools & Practices
-  items: [Git & GitHub, GitHub Actions, Docker, CI/CD, REST APIs, Authentication, LLM integration, Agile/Scrum]
+  items:
+    - { name: PostgreSQL, icon: postgresql/postgresql-original }
+    - { name: MySQL, icon: mysql/mysql-original }
+    - { name: SQL Server, icon: microsoftsqlserver/microsoftsqlserver-original }
+    - { name: MongoDB, icon: mongodb/mongodb-original }
+    - { name: Supabase, icon: supabase/supabase-original }
+    - { name: Firebase, icon: firebase/firebase-original }
+    - { name: Azure, icon: azure/azure-original }
+    - { name: AWS, icon: amazonwebservices/amazonwebservices-original, invert: true }
+    - { name: Vercel, icon: vercel/vercel-original, invert: true }
+- group: Tools
+  items:
+    - { name: Git, icon: git/git-original }
+    - { name: GitHub, icon: github/github-original, invert: true }
+    - { name: GitHub Actions, icon: githubactions/githubactions-original }
+    - { name: Docker, icon: docker/docker-original }
+    - { name: Jira, icon: jira/jira-original }
