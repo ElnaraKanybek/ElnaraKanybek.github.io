@@ -1,0 +1,6 @@
+# Jekyll config: GitHub Pages builds this site with Jekyll on every push.
+title: Elnara Kanybek
+description: Portfolio of Elnara Kanybek, software developer in Montréal.
+
+exclude:
+  - README.md

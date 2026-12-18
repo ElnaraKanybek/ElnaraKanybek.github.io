@@ -1,0 +1,8 @@
+- group: Languages
+  items: [Python, TypeScript, JavaScript, C#, Java, C++, Kotlin, SQL, HTML, CSS]
+- group: Frameworks & Libraries
+  items: [React, Next.js, Node.js, ASP.NET, Jetpack Compose, Compose Multiplatform, WPF, Tailwind CSS]
+- group: Data & Cloud
+  items: [PostgreSQL, MySQL, SQL Server, MongoDB, Supabase, Firebase, Azure, AWS, Vercel]
+- group: Tools & Practices
+  items: [Git & GitHub, GitHub Actions, Docker, CI/CD, REST APIs, Authentication, LLM integration, Agile/Scrum]

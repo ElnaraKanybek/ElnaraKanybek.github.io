@@ -33,6 +33,20 @@ const projects = [
 		git_repo: "https://github.com/ElnaraKanybek/codescout",
 	},
 	{
+		name: "MyFunds",
+		image_path: "assets/screen/myfunds_screen.png",
+		description:
+			"Budgeting app for students that turns income, expenses and savings goals into a daily spending limit, checks purchases before you make them, and builds better habits with no-spend challenges.",
+		tech_stack: [
+			"Kotlin",
+			"Kotlin Multiplatform",
+			"Compose Multiplatform",
+			"Material 3",
+			"Supabase",
+		],
+		git_repo: "https://github.com/ElnaraKanybek/MyFunds",
+	},
+	{
 		name: "WealthLens",
 		image_path: "assets/screen/wealthlens_screen.png",
 		description:
@@ -50,6 +64,22 @@ const projects = [
 		demo_url: "https://johnabbott.qc.ca/jachacks",
 	},
 	{
+		name: "Campusly",
+		image_path: "assets/screen/campusly_screen.png",
+		description:
+			"Campus marketplace where students buy and sell used items and chat with sellers to arrange the deal, with secure sign-in through Keycloak.",
+		tech_stack: [
+			"C#",
+			"ASP.NET Core",
+			"Razor Pages",
+			"SQL Server",
+			"Keycloak",
+			"Azure Container Apps",
+		],
+		git_repo: "https://github.com/ElnaraKanybek/Campusly",
+		demo_url: "https://client.mangowater-aa55252d.canadacentral.azurecontainerapps.io/",
+	},
+	{
 		name: "MyChef",
 		image_path: "assets/screen/mychef_screen.png",
 		description:
@@ -63,6 +93,15 @@ const projects = [
 			"PostgreSQL",
 		],
 		git_repo: "https://github.com/ElnaraKanybek/mychef",
+	},
+	{
+		name: "Ghost Hunter",
+		image_path: "assets/screen/ghosthunter_screen.png",
+		description:
+			"Top-down horror game inspired by Luigi's Mansion. Explore a dark mansion where your flashlight is the only way to see, and hold the beam on ghosts to capture them before they catch you.",
+		tech_stack: ["JavaScript", "HTML Canvas", "itch.io"],
+		git_repo: "https://github.com/ElnaraKanybek/ghost-hunter",
+		demo_url: "https://elnarakan.itch.io/ghost-hunter",
 	},
 	{
 		name: "Cafe Curator",
