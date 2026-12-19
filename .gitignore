@@ -1,4 +1,5 @@
 .DS_Store
 assets/.DS_Store
-README.txt_site/
+README.txt
+_site/
 .jekyll-cache/

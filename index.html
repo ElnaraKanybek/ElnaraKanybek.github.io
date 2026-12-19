@@ -82,7 +82,7 @@
                 <h1 class="text-6xl font-bold text-center py-20 text-white">About Me</h1>
                 <div class="card bg-base-100/80 shadow max-w-3xl mx-auto">
                     <div class="card-body text-lg gap-4">
-                        <p>Software developer and CS student at John Abbott College. I enjoy working across the whole stack, from databases and APIs to the interface, and lately I've been building with AI and LLMs.</p>
+                        <p>Software developer and Computer Science &amp; Mathematics student at John Abbott College. I enjoy working across the whole stack, from databases and APIs to the interface, and lately I've been building with AI and LLMs.</p>
                     </div>
                 </div>
                 {% assign devicon = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/" %}
@@ -103,9 +103,6 @@
                     </div>
                     {% endfor %}
                 </div>
-                <div class="flex flex-wrap gap-3 justify-center max-w-4xl mx-auto mt-8">
-                    {% for practice in site.data.practices %}<span class="badge badge-lg badge-outline badge-primary">{{ practice }}</span>{% endfor %}
-                </div>
             </div>
 
             <div id="projects" class="mx-10">
@@ -118,43 +115,25 @@
 
             <div id="involvement" class="mx-10">
                 <h1 class="text-6xl font-bold text-center py-20 text-white">Involvement</h1>
-                <ul class="timeline timeline-vertical timeline-snap-icon max-md:timeline-compact max-w-5xl mx-auto">
+                <div class="max-w-3xl mx-auto">
                     {% for item in site.data.involvement %}
-                    {% assign odd = forloop.index | modulo: 2 %}
-                    <li>
-                        {% unless forloop.first %}<hr class="bg-primary/40">{% endunless %}
-                        <div class="timeline-middle">
-                            <div class="w-12 h-12 rounded-full bg-base-100 border-2 border-primary flex items-center justify-center text-2xl shadow-lg">{{ item.icon }}</div>
+                    <div class="involvement-row">
+                        <p class="involvement-date">{{ item.date }}</p>
+                        <div>
+                            <h2 class="text-xl font-semibold text-white">{{ item.title }}</h2>
+                            <p class="opacity-70">{{ item.org }}</p>
+                            <p class="mt-2 opacity-90">{{ item.text }}</p>
                         </div>
-                        <div class="{% if odd == 1 %}timeline-start md:text-end{% else %}timeline-end{% endif %} mb-10">
-                            <div class="card bg-base-100/80 shadow-lg border border-white/10 hover:-translate-y-1 transition-transform duration-200">
-                                <div class="card-body">
-                                    <div class="flex flex-wrap gap-2 items-center {% if odd == 1 %}md:justify-end{% endif %}">
-                                        <span class="badge badge-primary">{{ item.tag }}</span>
-                                        <time class="font-mono text-sm opacity-70">{{ item.date }}</time>
-                                    </div>
-                                    <h2 class="text-xl font-bold text-white">{{ item.title }}</h2>
-                                    <p class="text-primary font-medium">{{ item.org }}</p>
-                                    <p class="opacity-90">{{ item.text }}</p>
-                                    {% if item.highlights %}
-                                    <div class="flex flex-wrap gap-2 mt-1 {% if odd == 1 %}md:justify-end{% endif %}">
-                                        {% for h in item.highlights %}<span class="badge badge-soft">{{ h }}</span>{% endfor %}
-                                    </div>
-                                    {% endif %}
-                                </div>
-                            </div>
-                        </div>
-                        {% unless forloop.last %}<hr class="bg-primary/40">{% endunless %}
-                    </li>
+                    </div>
                     {% endfor %}
-                </ul>
+                </div>
 
                 <h2 class="text-4xl font-bold text-center pt-20 pb-10 text-white">Outside of Code</h2>
                 <div class="flex flex-wrap gap-5 justify-center max-w-5xl mx-auto">
                     {% for hobby in site.data.hobbies %}
                     <div class="card bg-base-100/80 shadow w-40">
                         <div class="card-body items-center text-center">
-                            <span class="text-5xl">{{ hobby.emoji }}</span>
+                            <img src="https://api.iconify.design/{{ hobby.icon }}.svg?color=%23ffffff" alt="" class="w-12 h-12" loading="lazy">
                             <p class="font-semibold">{{ hobby.name }}</p>
                         </div>
                     </div>

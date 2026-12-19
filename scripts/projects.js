@@ -61,7 +61,7 @@ const projects = [
 			"Official website for JACHacks, the John Abbott College hackathon (200+ participants). I co-organized the event and built and deployed the front end.",
 		tech_stack: ["HTML", "CSS", "JavaScript", "Cloudflare", "MLH"],
 		git_repo: "https://github.com/John-Abbott-College/JACHacks-Website",
-		demo_url: "https://johnabbott.qc.ca/jachacks",
+		demo_url: "https://jachacks.pages.dev/",
 	},
 	{
 		name: "Campusly",
@@ -118,14 +118,6 @@ const projects = [
 		],
 		git_repo: "https://github.com/ElnaraKanybek/cafe-curator",
 		demo_url: "https://cafe-curator.vercel.app/",
-	},
-	{
-		name: "GhibliVerse",
-		image_path: "assets/screen/ghibliverse_screen.png",
-		description:
-			"Browse Studio Ghibli films and quickly find movies using live search and autocomplete suggestions.",
-		tech_stack: ["HTML", "CSS", "JavaScript", "jQuery", "Studio Ghibli API"],
-		git_repo: "https://github.com/ElnaraKanybek/ghibliverse",
 	},
 ];
 

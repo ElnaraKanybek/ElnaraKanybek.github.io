@@ -1,23 +1,19 @@
-# icon: emoji shown in the timeline. tag: short label shown as a badge.
+- title: Incoming Software Engineering Intern
+  org: Hydro-Québec
+  date: Winter 2027
+  text: Joining Hydro-Québec as a software engineering intern for the Winter 2027 term.
+
 - title: Hackathon Organizer & Front-End Developer
   org: JACHacks, John Abbott College
   date: Jan – Apr 2026
-  icon: 🚀
-  tag: Leadership
   text: Co-organized a 200+ participant hackathon and built and deployed the official event website.
-  highlights: [200+ participants, Event website, Organizing team]
 
-- title: AI4Good Lab, Machine Learning Bootcamp
-  org: Mila – Quebec AI Institute
+- title: Machine Learning & AI Fellow
+  org: AI4Good Lab, Mila – Quebec AI Institute
   date: May – Jun 2026
-  icon: 🤖
-  tag: Program
   text: Machine learning program covering neural networks, reinforcement learning and responsible AI.
-  highlights: [Neural networks, Reinforcement learning, Responsible AI]
 
-- title: Spärck Futur.e Numérique Scholarship
-  org: BDC & National Bank of Canada
+- title: FORTES Women in Tech Scholarship
+  org: National Bank of Canada & Business Development Bank of Canada
   date: "2024"
-  icon: 🏆
-  tag: Award
   text: Scholarship for women pursuing careers in tech.

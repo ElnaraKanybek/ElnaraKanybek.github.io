@@ -1,10 +1,6 @@
-- name: Tennis
-  emoji: 🎾
-- name: Badminton
-  emoji: 🏸
-- name: Skiing
-  emoji: ⛷️
-- name: Painting
-  emoji: 🎨
-- name: Hiking
-  emoji: 🥾
+# icon: Iconify icon name, "set/name" (https://icones.js.org)
+- { name: Tennis, icon: mdi/tennis }
+- { name: Badminton, icon: mdi/badminton }
+- { name: Skiing, icon: mdi/ski }
+- { name: Painting, icon: mdi/palette }
+- { name: Hiking, icon: mdi/hiking }
