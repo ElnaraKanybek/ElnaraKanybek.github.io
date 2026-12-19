@@ -8,8 +8,10 @@ const elnara_assets = [
 
 const elnaraContainer = document.getElementById("elnara-container");
 
-// Random order on every page load (delete this line for a fixed order)
-elnara_assets.sort(() => Math.random() - 0.5);
+// photo1 always shows first; the other photos are shuffled on every page load
+const [firstPhoto, ...otherPhotos] = elnara_assets;
+otherPhotos.sort(() => Math.random() - 0.5);
+elnara_assets.splice(0, elnara_assets.length, firstPhoto, ...otherPhotos);
 
 let imagesHTML = "";
 elnara_assets.forEach((asset) => {
